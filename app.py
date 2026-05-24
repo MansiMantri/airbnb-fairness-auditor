@@ -30,6 +30,7 @@ def load_css():
 
     /* ── Hide Streamlit chrome ── */
     #MainMenu, footer, header { visibility: hidden; }
+    [data-testid="stSidebarNav"] { display: none; }
     .block-container { padding-top: 1rem; padding-bottom: 2rem; }
 
     /* ── Sidebar ── */
