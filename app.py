@@ -29,7 +29,8 @@ def load_css():
     html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
 
     /* ── Hide Streamlit chrome ── */
-    #MainMenu, footer, header { visibility: hidden; }
+    #MainMenu, footer { visibility: hidden; }
+    [data-testid="stToolbar"] { visibility: hidden; }
     .block-container { padding-top: 1rem; padding-bottom: 2rem; }
 
     /* ── Sidebar ── */
