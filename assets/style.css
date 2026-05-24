@@ -1,0 +1,21 @@
+/* ═══════════════════════════════════════════════════════════════
+   Airbnb Fairness Auditor — Custom Streamlit Theme
+   Aesthetic: Dark editorial, data-journalism meets luxury audit
+   ═══════════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap');
+
+/* ── Root Variables ── */
+:root {
+    --bg-primary:    #0a0a0f;
+    --bg-card:       #111118;
+    --bg-elevated:   #1a1a24;
+    --accent-red:    #ff4757;
+    --accent-amber:  #ffa502;
+    --accent-green:  #2ed573;
+    --accent-blue:   #1e90ff;
+    --text-primary:  #f0f0f5;
+    --text-secondary:#9090aa;
+    --border:        rgba(255,255,255,0.06);
+    --glow-red:      0 0 30px rgba(255,71,87,0.15);
+}
