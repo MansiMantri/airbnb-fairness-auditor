@@ -30,7 +30,6 @@ def load_css():
 
     /* ── Hide Streamlit chrome ── */
     #MainMenu, footer, header { visibility: hidden; }
-    [data-testid="stSidebarNav"] { display: none; }
     .block-container { padding-top: 1rem; padding-bottom: 2rem; }
 
     /* ── Sidebar ── */
@@ -279,21 +278,21 @@ def get_artifacts():
 page_name = page.split(" ", 1)[1].strip()
 
 if page_name == "Home":
-    from pages import home
+    from views import home
     home.render(get_artifacts)
 
 elif page_name == "Audit Dashboard":
-    from pages import dashboard
+    from views import dashboard
     dashboard.render(get_artifacts)
 
 elif page_name == "SHAP Explorer":
-    from pages import shap_page
+    from views import shap_page
     shap_page.render(get_artifacts)
 
 elif page_name == "Price Predictor":
-    from pages import predictor
+    from views import predictor
     predictor.render(get_artifacts)
 
 elif page_name == "Methodology":
-    from pages import methodology
+    from views import methodology
     methodology.render()
